@@ -1,0 +1,19 @@
+{
+  "name": "tripswipe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Group trip decision-making app with Tinder-like swiping",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "dev:api": "pnpm --filter @tripswipe/api dev",
+    "dev:web": "pnpm --filter @tripswipe/web dev",
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test",
+    "lint": "pnpm -r run lint",
+    "clean": "pnpm -r run clean"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "pnpm@8.15.0"
+}
